@@ -155,14 +155,20 @@ public class PersonController {
         return TemplateDto.from(templateRepository.save(t));
     }
 
+    /** Borra una plantilla; la anterior que terminaba el día antes vuelve a cubrir su rango. */
     @DeleteMapping("/{id}/templates/{templateId}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
+    @Transactional
     public void deleteTemplate(@PathVariable Long id, @PathVariable Long templateId) {
         Person person = find(id);
         DefaultTemplate t = templateRepository.findById(templateId)
                 .filter(x -> x.getPerson().getId().equals(person.getId()))
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Plantilla no encontrada: " + templateId));
+        List<DefaultTemplate> others = templateRepository.findByPersonWithLines(person).stream()
+                .filter(x -> !x.getId().equals(t.getId()))
+                .toList();
         templateRepository.delete(t);
+        TemplatePeriods.reopenPrevious(t, others).ifPresent(templateRepository::save);
     }
 
     // ------------------------------------------------------------------ mes y días explícitos

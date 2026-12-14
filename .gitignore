@@ -33,3 +33,9 @@ frontend/dist/
 # SO
 .DS_Store
 Thumbs.db
+
+# Pruebas de desarrollo (e2e)
+e2e/node_modules/
+e2e/resultados/
+samples/e2e-catalogues/
+e2e/*.log

@@ -1,0 +1,11 @@
+# Instancia de pruebas aislada: docker compose -p arqa ... (ver e2e/arrancar.ps1)
+services:
+  db:
+    ports: !override
+      - "5442:5432"
+  backend:
+    ports: !override
+      - "8180:8080"
+  frontend:
+    ports: !override
+      - "4300:80"

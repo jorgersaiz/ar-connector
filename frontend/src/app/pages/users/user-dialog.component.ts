@@ -44,7 +44,7 @@ export interface UserDialogData {
               <mat-option value="CONSULTANT">Consultor</mat-option>
             </mat-select>
           </mat-form-field>
-          <mat-form-field>
+          <mat-form-field subscriptSizing="dynamic">
             <mat-label>Persona asociada</mat-label>
             <mat-select formControlName="personId">
               <mat-option [value]="null">— Ninguna —</mat-option>

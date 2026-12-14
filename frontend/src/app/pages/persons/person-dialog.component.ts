@@ -31,12 +31,12 @@ export interface PersonDialogData {
     <mat-dialog-content>
       <form [formGroup]="form" class="dialog-form">
         <div class="row">
-          <mat-form-field>
+          <mat-form-field subscriptSizing="dynamic">
             <mat-label>UID (BBVA)</mat-label>
             <input matInput formControlName="uid" />
             <mat-hint>Identificador de usuario en Activity Report</mat-hint>
           </mat-form-field>
-          <mat-form-field>
+          <mat-form-field subscriptSizing="dynamic">
             <mat-label>Código GPS</mat-label>
             <input matInput formControlName="gpsCode" />
             @if (gpsHint()) { <mat-hint>{{ gpsHint() }}</mat-hint> }
@@ -51,7 +51,7 @@ export interface PersonDialogData {
           <input matInput type="email" formControlName="email" />
         </mat-form-field>
         <div class="row">
-          <mat-form-field>
+          <mat-form-field subscriptSizing="dynamic">
             <mat-label>Geografía</mat-label>
             <input matInput formControlName="geography" (blur)="upper()" style="text-transform: uppercase" />
             <mat-hint>Ej. ES, MX, PE</mat-hint>

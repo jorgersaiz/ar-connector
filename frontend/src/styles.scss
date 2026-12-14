@@ -134,7 +134,11 @@ pre.csv {
   flex-direction: column;
   gap: 4px;
   min-width: 360px;
-  .row { display: flex; gap: 12px; flex-wrap: wrap; > * { flex: 1 1 160px; } }
+  // Que la etiqueta flotante del primer campo no quede cortada por el borde del contenido del diálogo
+  padding-top: 8px;
+  // Los campos con ayuda de altura variable dejan su propio hueco antes del siguiente
+  .mat-mdc-form-field-subscript-dynamic-size { margin-bottom: 12px; }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-start; > * { flex: 1 1 160px; } }
 }
 
 .snack-error { white-space: pre-line; }
