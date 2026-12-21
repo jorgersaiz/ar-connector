@@ -39,7 +39,7 @@ notifications:
 # Datos que el proveedor comunica a los administradores de Activity Report
 # (entidad "Vendors" del documento). Si no cuadran, BBVA rechaza la llamada.
 activity-report:
-  base-url: ${AR_BASE_URL:https://au-bbva-gateway.appspot.com/timereport/api/vendors}
+  base-url: ${AR_BASE_URL:https://au-gag.bbva.com/timereport/api/vendors}
   requestor-email: ${AR_REQUESTOR_EMAIL:}
   gps-codes: ${AR_GPS_CODES:}
   geographies: ${AR_GEOGRAPHIES:}

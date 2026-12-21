@@ -145,7 +145,8 @@ aplica). Los datos de DEV son de prueba: no incluye España.
    un usuario válido de Arktic para hacer un registro real (sin él,
    `hidden_task_types` sigue vacío). Los catálogos históricos están vacíos en
    DEV y BBVA no los considera necesarios para imputar.
-2. Si AU y PRO también cambian de dominio (como DEV a `dev-gag.bbva.com`).
+2. ~~Si AU y PRO también cambian de dominio~~: sí, AU `au-gag.bbva.com` y PRO
+   `gag.bbva.com` (confirmado en diciembre 2026).
 3. Las credenciales de AU y PRO (una por entorno).
 4. Confirmación de que tienen los datos de Arktic: GPS `0000417143`,
    Requestor y geografía `ES`.

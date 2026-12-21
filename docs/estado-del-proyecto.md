@@ -39,7 +39,8 @@ De BBVA (ver la lista completa en `respuestas-bbva-2026-09.md`):
 
 1. El uid de DEV de un usuario válido de Arktic, para probar un registro real
    (y que `hidden_task_types` deje de llegar vacío).
-2. Saber si AU y PRO cambian de dominio como DEV, y sus credenciales.
+2. Las credenciales (JSON de la cuenta de servicio) de AU y PRO. Los dominios
+   ya están confirmados: `au-gag.bbva.com` y `gag.bbva.com`.
 3. Fecha a partir de la cual se deja de imputar a mano (cada envío
    sobrescribe el día completo de la persona).
 

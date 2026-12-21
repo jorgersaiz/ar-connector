@@ -33,7 +33,7 @@ services:
       DB_USER: ar_connector
       DB_PASSWORD: changeme
       # Valores en un fichero .env local (no versionado); ver .env.example
-      AR_BASE_URL: ${AR_BASE_URL:-https://au-bbva-gateway.appspot.com/timereport/api/vendors}
+      AR_BASE_URL: ${AR_BASE_URL:-https://au-gag.bbva.com/timereport/api/vendors}
       AR_REQUESTOR_EMAIL: ${AR_REQUESTOR_EMAIL:-}
       # Credencial de la cuenta de servicio: fichero dentro de ./secrets (ver secrets/LEEME.md)
       AR_CREDENTIALS_FILE: ${AR_CREDENTIALS_FILE:-}
