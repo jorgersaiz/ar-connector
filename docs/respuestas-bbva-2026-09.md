@@ -139,6 +139,12 @@ El `countries` de DEV trae un país con `onhold_margin` vacío; el conector lo
 acepta desde la migración V11 (sin margen, la regla correspondiente no se
 aplica). Los datos de DEV son de prueba: no incluye España.
 
+## Pruebas contra PRO
+
+| Fecha | Cambio | Respuesta de BBVA |
+|---|---|---|
+| 22/12/2026 | BBVA entrega la cuenta de servicio de PRO (`prv-arktic@bbva-timereport-sp`) y da de alta a Arktic en su BBDD de PRO. Requestor `Fernando.Albacete.contractor@bbva.com` | Google emite el token sin problema, pero `gag.bbva.com` responde 401 "The consumer application is not valid" en los 8 catálogos y los dos feedback (igual con `X-BBVA-AppId` = `project_id` y con el Requestor en minúsculas). El dominio antiguo `bbva-gateway.appspot.com` da 401 "The requestor application cannot be retrieved". Todo apunta a que el gateway de PRO aún no reconoce la cuenta de servicio de Arktic como aplicación consumidora, como pasó en DEV hasta que GCP corrigió los contratos de acceso (23/11). Pendiente de BBVA |
+
 ## Pendiente de BBVA
 
 1. Todos los endpoints funcionan en DEV (24/11/2026). Falta el uid de DEV de
